@@ -1,0 +1,23 @@
+{
+  "name": "BMSPackInstaller",
+  "repo": "BMSPackInstaller",
+  "version": "1.0.0",
+  "live": false,
+  "artifact": "artifacts/BMSPackInstaller-once.jar",
+  "sha256": "24392cad89f76dcc53d5806ef62754a7a649a22cdd6a6ba00c5e9d10fffba635",
+  "source_root": null,
+  "source_files": [
+    {
+      "class": "BMSPackInstaller",
+      "source": "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\six_packs_20261101\\BMSPackInstaller.java",
+      "sha256": "a25ee73c4647fac2c1d6b8ccf1bf6bd0f975be9bd70ea89f1fcc0e379c0ae155",
+      "alternatives": []
+    }
+  ],
+  "classes_without_located_source": [],
+  "matching_local_jars": [
+    "G:\\BMS_Dungeon_Install_26_2_2026_10_30\\six_packs_20261101\\BMSPackInstaller-once.jar"
+  ],
+  "source_build_match": "not rebuilt; exact server artifact archived separately",
+  "binary_omitted_secret_files": []
+}

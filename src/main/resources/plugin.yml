@@ -1,0 +1,6 @@
+name: BMSPackInstaller
+version: 1.0.0
+main: BMSPackInstaller
+api-version: '1.21'
+load: STARTUP
+loadbefore: [ModelEngine, MythicMobs, ItemsAdder, MCPets]
